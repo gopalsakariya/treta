@@ -1,0 +1,46 @@
+{
+  "name": "श्रीमद्वाल्मीकिरामायणम् — Open Scripture Archive",
+  "short_name": "Ramayana",
+  "description": "Free, open-access, offline-capable Valmiki Ramayana study platform with all 7 Kandas, 648 Sargas, 23,000+ shlokas, 108-character encyclopedia, 12 Indian scripts, Sanskrit dictionary, and study studio.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait-primary",
+  "categories": ["books", "education", "reference"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%23000000'/%3E%3Ccircle cx='256' cy='256' r='190' fill='none' stroke='%23F59E0B' stroke-width='14' opacity='0.35'/%3E%3Ctext x='256' y='315' text-anchor='middle' font-size='195' font-family='serif' fill='%23F59E0B'%3E%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Sundara Kanda",
+      "short_name": "Sundara",
+      "description": "Open Sundara Kanda directly",
+      "url": "./index.html#/kanda/5"
+    },
+    {
+      "name": "Character Encyclopedia",
+      "short_name": "Characters",
+      "description": "Explore 108 canonical Ramayana characters",
+      "url": "./index.html#/explore?tab=characters"
+    },
+    {
+      "name": "Global Search",
+      "short_name": "Search",
+      "description": "Search shlokas, sargas, and characters",
+      "url": "./index.html#/search"
+    },
+    {
+      "name": "Personal Library",
+      "short_name": "Library",
+      "description": "Open bookmarks, highlights, and notes",
+      "url": "./index.html#/library"
+    }
+  ]
+}
